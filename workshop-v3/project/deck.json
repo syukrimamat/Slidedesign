@@ -1,0 +1,135 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T07:06:35Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Malaysian SNR Workshop V3",
+ "order": [
+  "cover",
+  "chart-kosong",
+  "masih-struggle",
+  "big-promise",
+  "dari-bawah",
+  "nobody-saw",
+  "turning-point",
+  "jumpa-msnr",
+  "kenapa-share",
+  "life-goal",
+  "kenapa-trading",
+  "reality-check",
+  "lima-tahun",
+  "ideal-tuesday",
+  "harga-kehidupan",
+  "skill-not-shortcut",
+  "belief-reset",
+  "identity",
+  "mindset-tak-cukup",
+  "five-mistakes",
+  "m1-strategy",
+  "m2-why",
+  "m3-snr-sama",
+  "m4-terus-entry",
+  "m5-improving",
+  "need-a-process",
+  "apa-itu-snr",
+  "traditional-snr",
+  "intro-msnr",
+  "traditional-vs-msnr",
+  "a-v-gap",
+  "fresh-unfresh",
+  "snr-bukan-entry",
+  "blueprint",
+  "step1-direction",
+  "storyline",
+  "step2-location",
+  "step3-qualification",
+  "valid-invalid",
+  "step4-confirmation",
+  "breakout-pullback",
+  "step5-execution",
+  "checklist",
+  "break",
+  "i-we-you",
+  "case-01",
+  "case-02",
+  "vote",
+  "case-03",
+  "review",
+  "before-after",
+  "knowledge-vs-skill",
+  "ronaldo",
+  "train-together",
+  "learn-apply-review",
+  "remember-why",
+  "next-7-days",
+  "fira-mastermind",
+  "join",
+  "closing"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "Opening and big promise",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Fira’s founder story",
+   "start": "dari-bawah"
+  },
+  "s3": {
+   "description": "Life direction, mindset and belief systems",
+   "start": "life-goal"
+  },
+  "s4": {
+   "description": "WOW 1: the five trading mistakes",
+   "start": "five-mistakes"
+  },
+  "s5": {
+   "description": "Understanding Malaysian SNR",
+   "start": "apa-itu-snr"
+  },
+  "s6": {
+   "description": "WOW 2: the Malaysian SNR Blueprint",
+   "start": "blueprint"
+  },
+  "s7": {
+   "description": "Break",
+   "start": "break"
+  },
+  "s8": {
+   "description": "Practical implementation",
+   "start": "i-we-you"
+  },
+  "s9": {
+   "description": "WOW 3: knowledge vs execution",
+   "start": "knowledge-vs-skill"
+  },
+  "s10": {
+   "description": "Action plan and Fira Mastermind",
+   "start": "remember-why"
+  },
+  "s11": {
+   "description": "Q&A and closing",
+   "start": "closing"
+  }
+ },
+ "faces": {
+  "montserrat": {
+   "family": "Montserrat",
+   "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+  }
+ },
+ "designSystems": []
+}

@@ -1,4 +1,12 @@
-# Slidedesign: Malaysian SNR Masterclass
+# Slidedesign
+
+## Malaysian SNR Workshop V3 (60 slides)
+
+Lives in `workshop-v3/`. `python3 build.py` writes the slides to `workshop-v3/project/`. Slide content is in `act1.py`, `act2.py` and `act3.py`; chart and frame helpers are in `lib.py`; shared styles are in `project_deck.css`. Read `workshop-v3/PRODUCTION_CHECKLIST.md` before presenting.
+
+---
+
+# Malaysian SNR Masterclass (earlier 32-slide deck)
 
 A premium redesign of the 32-slide **MALAYSIAN SNR MASTERCLASS** deck: *From Following Signals to Understanding the Market.*
 
