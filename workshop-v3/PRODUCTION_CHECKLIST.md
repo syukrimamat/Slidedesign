@@ -35,7 +35,9 @@ Every candlestick chart is generated sample data, not market history. Replace wi
 | 59 | Official QR and five `[confirm]` fields, including broker costs and referral relationship |
 
 ## 5. Photos and screenshots (empty frames in the deck)
-1 hero (cut-out PNG) · 5 early life · 6 three story photos · 8 learning · 11 four WHY photos · 14 ordinary morning · 53 football training (licensed) · 54 team training · 56 family · 58 two community screenshots (members' consent, names and numbers removed)
+1 hero (cut-out PNG) · 5 early life · 6 three story photos · 8 learning · 56 family · 58 two community screenshots (members' consent, names and numbers removed)
+
+**Draft photos to license or replace:** slides 11, 14, 53 and 54 use the reference images linked in the outline. Usage rights are not confirmed, and slide 53 shows a recognisable public figure.
 
 ## 6. Take-home toolkit (slide 57, not yet made)
 Cheat sheet · five-step checklist · chart worksheet · practice tracker

@@ -14,12 +14,13 @@ slide("ronaldo","dark",f'''{photo(880,1080,"FOTO: latihan bola sepak<br>(guna ga
 '''**The football analogy.**
 - Bayangkan belajar positioning, shooting dan ball control dari Ronaldo untuk satu sesi.
 - Tanya: "Adakah you terus jadi footballer yang mahir?" Tunggu jawapan.
-**[PRODUCTION]** Guna gambar berlesen. Jangan guna gambar Ronaldo dengan cara yang nampak macam dia endorse Fira Mastermind.''')
+**[PRODUCTION]** Gambar sekarang ialah gambar rujukan dari outline, sebagai draft. Beli lesen atau ganti sebelum digunakan. Jangan guna gambar Ronaldo dengan cara yang nampak macam dia endorse Fira Mastermind.''')
 # 54
 slide("train-together","light",f'''<h2>What If You Could Train Together Regularly?</h2>{photo(1664,460,"FOTO: satu pasukan berlatih bersama")}<div style="flex:1;"></div>
 <div class="row" style="gap:28px;">'''+"".join(f'<div class="f1 line"><h3 style="font-size:36px;">{t}</h3></div>' for t in ["Observe","Practise","Ask questions","Receive feedback","Correct mistakes"])+'''</div>''',
 '''- Terangkan nilai persekitaran belajar yang berterusan.
-- **Jangan kata belajar sendiri itu mustahil.** Cuma, feedback mempercepatkan pembetulan kesilapan.''')
+- **Jangan kata belajar sendiri itu mustahil.** Cuma, feedback mempercepatkan pembetulan kesilapan.
+**[PRODUCTION]** Gambar sekarang ialah gambar rujukan dari outline, sebagai draft. Beli lesen atau ganti sebelum digunakan.''')
 # 55
 slide("learn-apply-review","pink mid",'''<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px 48px;"><p class="giant" style="font-size:196px;letter-spacing:-8px;">Learn.</p><p class="giant" style="font-size:196px;letter-spacing:-8px;">Apply.</p><p class="giant" style="font-size:196px;letter-spacing:-8px;">Review.</p><p class="giant" style="font-size:196px;letter-spacing:-8px;color:#FFFFFF;">Repeat.</p></div>''',
 '''**WOW moment 03.**

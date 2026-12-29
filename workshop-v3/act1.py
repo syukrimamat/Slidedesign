@@ -109,7 +109,7 @@ slide("kenapa-trading","light",f'''<h2>Kenapa Sebenarnya You Nak Trading?</h2><d
 <div class="row" style="gap:32px;">{pc("Family","FOTO: keluarga bersama")}{pc("Freedom","FOTO: masa sendiri")}{pc("Independence","FOTO: kerja dari rumah")}{pc("Financial Security","FOTO: urus duit keluarga")}</div>''',
 '''- Fira kongsi WHY sendiri dan harapan untuk keluarga dulu. Lepas itu baru tanya audience.
 - Minta mereka tulis SATU sebab dan simpan. Kita akan panggil balik di slide 56.
-**[PRODUCTION]** Empat gambar. Gambar sebenar Fira lebih kuat daripada stock photo.''')
+**[PRODUCTION]** Gambar sekarang ialah gambar rujukan dari outline, sebagai draft. Beli lesen atau ganti sebelum digunakan. Gambar sebenar Fira lebih kuat.''')
 
 # 12
 def q(t): return f'<div class="line" style="height:190px;"><p style="font-size:44px;font-weight:600;line-height:1.25;">{t}</p></div>'
@@ -134,7 +134,8 @@ slide("ideal-tuesday","light",f'''{photo(800,1080,"FOTO: satu pagi yang biasa<br
 <div class="col" style="width:880px;gap:0;"><p class="line" style="padding-top:20px;padding-bottom:20px;">You bangun pukul berapa?</p><p class="line" style="padding-top:20px;padding-bottom:20px;">You masih bekerja dekat tempat yang sama?</p><p class="line" style="padding-top:20px;padding-bottom:20px;">You ada masa untuk family?</p><p class="line" style="padding-top:20px;padding-bottom:20px;">You masih risau bila buka banking app?</p></div>
 <p class="punch" style="width:900px;">Sometimes, you just want a better ordinary day.</p>''',
 '''- Minta mereka pejam mata. Bacakan soalan satu demi satu.
-- Poinnya bukan kereta mewah. Kadang-kadang kita cuma nak hari biasa yang lebih baik.''',cls="fw")
+- Poinnya bukan kereta mewah. Kadang-kadang kita cuma nak hari biasa yang lebih baik.
+**[PRODUCTION]** Gambar sekarang ialah gambar rujukan dari outline, sebagai draft. Beli lesen atau ganti sebelum digunakan.''',cls="fw")
 
 # 15
 slide("harga-kehidupan","light",'''<h2 style="width:1500px;">Berapa Sebenarnya Harga Kehidupan Yang You Nak?</h2>

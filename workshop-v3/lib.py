@@ -49,7 +49,20 @@ class Chart:
         svg=f'<svg aria-label="{html.escape(aria,True)}" width="{s.w}" height="{s.h}" viewBox="0 0 {s.w} {s.h}" style="position:absolute;left:0;top:0;width:{s.w}px;height:{s.h}px;">{g}{"".join(s.under)}{c}{"".join(s.over)}</svg>'
         return f'<div class="chart" style="width:{s.w}px;height:{s.h}px;background:{s.bg};{style}">{svg}{"".join(s.labels)}{extra}</div>'
 
+# Draft photos: the reference images linked in the outline. Label in the frame -> (uploaded image, alt text)
+PHOTOS={
+"FOTO: keluarga bersama":("bc95dfe0e98579e490864a22fcd5553a","Father sitting with his daughters by the sea"),
+"FOTO: masa sendiri":("e60d86d2a6c99fcaa573d176d5367a91","Woman relaxing with a cup of coffee on a garden patio"),
+"FOTO: kerja dari rumah":("075cc9030490d119d2eb0857c4085435","Woman smiling while working on a laptop at home"),
+"FOTO: urus duit keluarga":("08fc824d260d7b856eac0d146007ed9b","Couple reviewing household bills together on a sofa"),
+"FOTO: latihan bola sepak<br>(guna gambar berlesen)":("84dad67286f0064caee92be33d9ec318","Cristiano Ronaldo dribbling a ball in training"),
+"FOTO: satu pagi yang biasa<br>di rumah":("229833d306c557cb6635837683bf13f3","Child feeding her father at the breakfast table"),
+"FOTO: satu pasukan berlatih bersama":("9ede0e39b202e7609b1c5eb6f0d0cd47","Football team gathered around a coach on the training pitch"),
+}
 def photo(w,h,label,cls="",style=""):
+    if label in PHOTOS:
+        b,alt=PHOTOS[label]
+        return f'<img src="/_blob/{b}" alt="{alt}" style="width:{w}px;height:{h}px;object-fit:cover;flex-shrink:0;{style}">'
     top=32 if cls=='cut' else h-32-34*(label.count('<br>')+1)
     return (f'<div class="slot {cls}" style="width:{w}px;height:{h}px;{style}"><p class="slotl" style="position:absolute;left:32px;top:{top}px;width:{w-64}px;">{label}</p>'
             f'<img alt="{html.escape(label.replace("<br>"," "),True)}" style="position:absolute;left:0;top:0;width:{w}px;height:{h}px;object-fit:cover;"></div>')
